@@ -1,51 +1,66 @@
 ## Garri Figueroa
 
-Founder and CTO at **[Captalog](https://www.captalog.com)**. I build B2B SaaS for industries
-where the field is offline, the stakes are physical, and the paperwork is a legal obligation.
+**Ingeniero de software fullstack · Ruby on Rails, React Native, TypeScript, AWS**
+Buin, Región Metropolitana, Chile · Disponible · Remoto o híbrido en Santiago
 
-15+ years shipping software, most of it as the person accountable for the whole stack —
-architecture, infrastructure, and the parts nobody wants to own at 2am.
+Construyo software para operaciones donde el terreno está sin conexión, lo que está en juego
+es físico y el papeleo es una obligación legal. Más de 15 años entregando software, casi
+siempre como responsable de todo el stack: arquitectura, infraestructura y las partes que
+nadie quiere mantener a las 2 de la mañana.
 
-### What I'm building
+[Sitio y CV](https://gfiguero.github.io/vitrina/) ·
+[LinkedIn](https://www.linkedin.com/in/garri-figueroa-valladares-65376a15/) ·
+gfiguero@gmail.com
 
-**[Captalog](https://www.captalog.com)** — Offline-first platform for safety compliance in
-construction, mining, and energy. Field teams run checklists and inspections on sites with no
-connectivity; everything syncs when it can, and the audit trail has to hold up afterwards.
+### Qué estoy construyendo
 
-- Rails monolith serving both the web app and the mobile API — checklists, inspections, tasks,
-  incidents, dashboards
-- React Native (Expo) app built offline-first, not offline-tolerant: the local database is the
-  source of truth until sync says otherwise
-- Go CLI with OAuth2 and JSON output, so the platform is scriptable
+**[CaptaLog](https://www.captalog.com)**, como ingeniero de software del equipo fundador.
+Plataforma offline-first de inspecciones en terreno y cumplimiento normativo para
+construcción, minería y energía. Los equipos ejecutan pautas e inspecciones en faenas sin
+conectividad; todo se sincroniza cuando se puede y la trazabilidad tiene que sostenerse
+después.
 
-**[Valopes](https://www.valopes.com)** — Carbon footprint measurement platform. Rails, IoT
-ingestion, infrastructure as code on AWS.
+- Monolito Rails 8 que sirve la aplicación web y la API móvil: pautas, inspecciones, tareas,
+  incidencias y dashboards.
+- App React Native (Expo) offline-first: la base local es la fuente de verdad hasta que la
+  sincronización diga lo contrario, con conciliación entre dispositivo y servidor sin pérdida
+  de datos.
+- Servidor MCP propio que expone la plataforma a asistentes de IA, y un CLI en Go con OAuth2
+  y salida JSON para que la plataforma sea scriptable.
 
-### Stack
+Antes: **[Valopes](https://www.valopes.com)** (Rails 8 sobre AWS, huella de carbono y gestión
+de residuos), **AIM Manager** (liderazgo técnico, Rails y Hotwire) y SIEC3 para Carabineros
+(reescritura completa de un sistema sin documentación, con Clave Única).
 
-Ruby on Rails · React Native / Expo · TypeScript · Go · PostgreSQL · AWS (CloudFormation, S3,
-CloudFront) · offline-first sync · IoT ingestion
+### Proyectos públicos
 
-Comfortable well below the application layer when a problem demands it — see below.
+- **[fintual-portfolio](https://github.com/gfiguero/fintual-portfolio)**: rebalanceo de un
+  portafolio en Ruby con TDD, evals deterministas y guardrails.
+- **[vitrina](https://github.com/gfiguero/vitrina)**: un solo YAML genera mi CV en PDF, el
+  sitio y los textos de LinkedIn.
+- **[hyprub](https://github.com/gfiguero/hyprub)**: Hyprland sobre Ubuntu 26.04, port de
+  Omarchy sin Arch ni pacman.
 
 ### Open source
 
-I contribute where I hit real problems, not to farm activity.
+Contribuyo donde me topo con problemas reales.
 
-**[uunicorn/python-validity#256](https://github.com/uunicorn/python-validity/pull/256)** —
-Synaptics fingerprint sensors on Linux. Brought up a factory-empty `06cb:00b7` (`0xd51` silicon)
-from zero flash partitions to working enrollment, then contributed the result as a positive
-control for a `reset_blob` failure that had another contributor stuck for months, plus a fix for
-a startup bug that permanently bricks the driver if a firmware upload is interrupted.
+**[uunicorn/python-validity#256](https://github.com/uunicorn/python-validity/pull/256)**:
+sensores de huella Synaptics en Linux. Levanté un `06cb:00b7` (silicio `0xd51`) de fábrica,
+sin particiones en la flash, hasta lograr el enrolamiento, y aporté el resultado como control
+positivo para una falla de `reset_blob` que tenía trabado a otro contribuidor hace meses,
+junto con la corrección de un bug de arranque que deja el driver inutilizable si se
+interrumpe la carga del firmware.
 
-**[libfprint!626](https://gitlab.freedesktop.org/libfprint/libfprint/-/merge_requests/626)** —
-Hardware-validated the native Validity/Synaptics driver on silicon its author had no access to,
-and reported two blockers found in the process, including one affecting devices he had already
-validated.
+**[libfprint!626](https://gitlab.freedesktop.org/libfprint/libfprint/-/merge_requests/626)**:
+validé en hardware el driver nativo Validity/Synaptics sobre silicio al que su autor no tenía
+acceso, y reporté dos bloqueos, uno de ellos en dispositivos que él ya había validado.
 
-Both involved reading USB protocol traces, signed firmware blobs, and TLS handshakes against a
-sensor with no public documentation.
+Ambos requirieron leer trazas USB, blobs de firmware firmados y handshakes TLS contra un
+sensor sin documentación pública.
 
-### Contact
+### Stack
 
-[captalog.com](https://www.captalog.com) · gfiguero@gmail.com
+Ruby on Rails · React Native / Expo · TypeScript · Node.js · PHP / Symfony · Go ·
+MySQL · PostgreSQL · AWS (EC2, RDS, S3, CloudFront, CloudFormation) · Docker · Kamal ·
+Minitest · Sentry · MCP y Claude Code
